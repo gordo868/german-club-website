@@ -5,7 +5,7 @@
     "date": "September 29, 2025",
     "location": "Nolte Courtyard",
     "description": "A fun event with food, yard games, board games, trivia, and conversation",
-    "thumbnail": "beach1.jpg",
+    "thumbnail": "oktoberfest2.jpg",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   },
 
@@ -15,7 +15,47 @@
     "date": "October 29, 2025",
     "location": "Rapson 109",
     "description": "A chance to decorate pumpkins, watch a cozy fall movie, and practice your German",
-    "thumbnail": "beach2.jpg",
+    "thumbnail": "pumpkin1.jpg",
+    "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
+  },
+
+  {
+    "id": 3,
+    "name": "Cookie Decorating",
+    "date": "November 12, 2025",
+    "location": "Coffman 301",
+    "description": "A chance to decorate cookies, watch a fun movie, and practice your German",
+    "thumbnail": "cookie2.jpg",
+    "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
+  },
+
+  {
+    "id": 4,
+    "name": "Christkindlmarkt Visit",
+    "date": "December 6, 2025",
+    "location": "Minneapolis Christkindlmarkt",
+    "description": "A visit to an authentic European-style Christmas market in the Twin Cities with fresh food, hot drinks, and homemade craft goods",
+    "thumbnail": "christmas1.jpg",
+    "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
+  },
+
+  {
+    "id": 5,
+    "name": "Filmabend",
+    "date": "January 28, 2026",
+    "location": "Folwell 6",
+    "description": "A screening of 'Cabaret' in collaboration with Film Club",
+    "thumbnail": "cabaret1.jpg",
+    "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
+  },
+
+  {
+    "id": 6,
+    "name": "Valentinstag",
+    "date": "February 12, 2026",
+    "location": "Coffman 303",
+    "description": "A screening of 'Cabaret' in collaboration with Film Club",
+    "thumbnail": "valentinstag1.jpg",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   }
 ]

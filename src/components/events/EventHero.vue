@@ -22,8 +22,10 @@ const props = defineProps({
 .hero {
   border: 1px solid black;
   border-radius: 15px;
-  min-height: 200px;
-  width: 200px;
+  min-height: 150px;
+  min-width: 300px;
+  flex-grow: 1;
+  max-width: 100%;
   background-size: cover;
   display: flex;
   flex-direction: column;
