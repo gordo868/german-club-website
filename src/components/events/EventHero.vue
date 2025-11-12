@@ -1,0 +1,41 @@
+<script setup>
+const props = defineProps({
+  thumbnail: {
+    type: String,
+    required: true,
+  },
+
+  name: {
+    type: String,
+    required: true,
+  },
+})
+</script>
+
+<template>
+  <div class="hero" :style="`background-image: url(./src/assets/${props.thumbnail})`">
+    <div class="opaque-footer">{{props.name}}</div>
+  </div>
+</template>
+
+<style scoped>
+.hero {
+  border: 1px solid black;
+  border-radius: 15px;
+  min-height: 200px;
+  width: 200px;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  .opaque-footer {
+    background-color: black;
+    color: white;
+    padding: 16px;
+    text-transform: uppercase;
+    opacity: 0.65;
+    border-radius: 0 0 14px 14px;
+  }
+}
+</style>

@@ -5,7 +5,7 @@
     "date": "September 29, 2025",
     "location": "Nolte Courtyard",
     "description": "A fun event with food, yard games, board games, trivia, and conversation",
-    "thumbnail": "path/to/thumb",
+    "thumbnail": "beach1.jpg",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   },
 
@@ -15,7 +15,7 @@
     "date": "October 29, 2025",
     "location": "Rapson 109",
     "description": "A chance to decorate pumpkins, watch a cozy fall movie, and practice your German",
-    "thumbnail": "path/to/thumb",
+    "thumbnail": "beach2.jpg",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   }
 ]

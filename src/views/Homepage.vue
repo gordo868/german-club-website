@@ -1,13 +1,13 @@
 <script setup>
 import eventData from '@/data/events.json'
-
+import EventHero from '@/components/events/EventHero.vue'
 </script>
 
 <template>
   <div class="all-items">
-    <div class="item" v-for="thing in eventData" :key="thing.id">
-      {{ thing.name }}
-    </div>
+    <event-hero v-for="thing in eventData" :key="thing.id"
+      :thumbnail="thing.thumbnail"
+      :name="thing.name"/>
   </div>
 </template>
 
@@ -16,10 +16,5 @@ div.all-items {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-
-  div.item {
-    border: 1px solid black;
-    min-width: 400px;
-  }
 }
 </style>
