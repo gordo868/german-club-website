@@ -5,14 +5,16 @@ import NavBar from '@/components/NavBar.vue'
 <template>
   <section class="container">
     <header>
-      <nav-bar></nav-bar>
+      <nav-bar/>
     </header>
 
     <section class="content">
-      <router-view></router-view>
+      <router-view/>
     </section>
 
-    <footer>Made by Liz</footer>
+    <footer>
+      Made by Liz
+    </footer>
   </section>
 </template>
 
@@ -27,8 +29,8 @@ import NavBar from '@/components/NavBar.vue'
     }
 
     .content {
-      background-color: powderblue;
-      color: darkblue;
+      background-color: white;
+      color: black;
       padding: 10px;
       border-radius: 10px;
 

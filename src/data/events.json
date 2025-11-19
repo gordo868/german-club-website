@@ -5,7 +5,7 @@
     "date": "September 29, 2025",
     "location": "Nolte Courtyard",
     "description": "A fun event with food, yard games, board games, trivia, and conversation",
-    "thumbnail": "oktoberfest2.jpg",
+    "thumbnail": "oktoberfest.png",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   },
 
@@ -15,7 +15,7 @@
     "date": "October 29, 2025",
     "location": "Rapson 109",
     "description": "A chance to decorate pumpkins, watch a cozy fall movie, and practice your German",
-    "thumbnail": "pumpkin1.jpg",
+    "thumbnail": "kurbisfest.png",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   },
 
@@ -55,7 +55,7 @@
     "date": "February 12, 2026",
     "location": "Coffman 303",
     "description": "A screening of 'Cabaret' in collaboration with Film Club",
-    "thumbnail": "valentinstag1.jpg",
+    "thumbnail": "valentinstag.png",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   }
 ]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Elizabeth Gordon",
+    "position": "President",
+    "year": "Senior",
+    "major": "Technical Writing",
+    "funFact": "Liz is the best prez everrrrr!",
+    "image": "elizabeth.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Sophia Breuckman",
+    "position": "Treasurer",
+    "year": "Junior",
+    "major": "Computer Science",
+    "funFact": "Sophia is an everything bagel!",
+    "image": "sophia.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Lina Hemmig",
+    "position": "Secretary",
+    "year": "Junior",
+    "major": "Global Studies",
+    "funFact": "Lina is awesome sauce!",
+    "image": "lina.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Emily Roe",
+    "position": "Event Coordinator",
+    "year": "Junior",
+    "major": "Architecture",
+    "funFact": "Emily is a cool cat!",
+    "image": "emily.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Alexandra Schweiner",
+    "position": "Outreach Officer",
+    "year": "Sophomore",
+    "major": "Psychology",
+    "funFact": "Alexandra is the GOAT!",
+    "image": "alexandra.jpg"
+  }
+]

@@ -13,7 +13,7 @@ const props = defineProps({
 </script>
 
 <template>
-  <div class="hero" :style="`background-image: url(./src/assets/${props.thumbnail})`">
+  <div class="hero" :style="`background-image: url(./src/assets/photos/${props.thumbnail})`">
     <div class="opaque-footer">{{props.name}}</div>
   </div>
 </template>
@@ -22,22 +22,26 @@ const props = defineProps({
 .hero {
   border: 1px solid black;
   border-radius: 15px;
-  min-height: 150px;
-  min-width: 300px;
+  min-height: 300px;
+  min-width: 400px;
   flex-grow: 1;
-  max-width: 100%;
   background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
 
   .opaque-footer {
-    background-color: black;
+    background-color: rgba(0, 0, 0, 0.65);
     color: white;
     padding: 16px;
     text-transform: uppercase;
-    opacity: 0.65;
     border-radius: 0 0 14px 14px;
+
+    &:hover {
+      background-color: rgba(128, 0, 0,0.65);
+    }
   }
 }
 </style>
