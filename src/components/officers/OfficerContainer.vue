@@ -13,7 +13,7 @@ import OfficerCard from '@/components/officers/OfficerCard.vue'
 <style scoped>
 div.all-officers {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   gap: 1rem;
   flex-wrap: wrap;
   flex-grow: 1;

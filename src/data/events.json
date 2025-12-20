@@ -5,7 +5,7 @@
     "date": "September 29, 2025",
     "location": "Nolte Courtyard",
     "description": "A fun event with food, yard games, board games, trivia, and conversation",
-    "thumbnail": "oktoberfest.png",
+    "thumbnail": "oktoberfest.jpeg",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   },
 
@@ -25,7 +25,7 @@
     "date": "November 12, 2025",
     "location": "Coffman 301",
     "description": "A chance to decorate cookies, watch a fun movie, and practice your German",
-    "thumbnail": "cookie2.jpg",
+    "thumbnail": "cookie.jpeg",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   },
 
@@ -35,7 +35,7 @@
     "date": "December 6, 2025",
     "location": "Minneapolis Christkindlmarkt",
     "description": "A visit to an authentic European-style Christmas market in the Twin Cities with fresh food, hot drinks, and homemade craft goods",
-    "thumbnail": "christmas1.jpg",
+    "thumbnail": "christmas.JPG",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   },
 
@@ -56,6 +56,26 @@
     "location": "Coffman 303",
     "description": "A screening of 'Cabaret' in collaboration with Film Club",
     "thumbnail": "valentinstag.png",
+    "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
+  },
+
+  {
+    "id": 7,
+    "name": "Frühlingsfest",
+    "date": "March 12, 2026",
+    "location": "Nolte Courtyard",
+    "description": "A mid-semester get together to celebrate spring and the warming season",
+    "thumbnail": "fruhlingsfest.png",
+    "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
+  },
+
+  {
+    "id": 8,
+    "name": "World Cup",
+    "date": "April 14, 2026",
+    "location": "Fieldhouse",
+    "description": "A tournament-style soccer showdown with other cultural clubs from UMN",
+    "thumbnail": "worldcup.png",
     "highResImages": ["path/to/highResImage/1", "path/to/highResImage2"]
   }
 ]

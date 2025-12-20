@@ -6,7 +6,7 @@
     "year": "Senior",
     "major": "Technical Writing",
     "funFact": "Liz is the best prez everrrrr!",
-    "image": "elizabeth.jpg"
+    "image": "elizabeth.jpeg"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "year": "Junior",
     "major": "Computer Science",
     "funFact": "Sophia is an everything bagel!",
-    "image": "sophia.jpg"
+    "image": "sophia.jpeg"
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "year": "Junior",
     "major": "Global Studies",
     "funFact": "Lina is awesome sauce!",
-    "image": "lina.jpg"
+    "image": "lina.jpeg"
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@
     "year": "Junior",
     "major": "Architecture",
     "funFact": "Emily is a cool cat!",
-    "image": "emily.jpg"
+    "image": "emily.jpeg"
   },
   {
     "id": 5,
@@ -42,6 +42,6 @@
     "year": "Sophomore",
     "major": "Psychology",
     "funFact": "Alexandra is the GOAT!",
-    "image": "alexandra.jpg"
+    "image": "alexandra.jpeg"
   }
 ]

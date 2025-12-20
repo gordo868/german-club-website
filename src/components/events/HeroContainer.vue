@@ -21,6 +21,7 @@ const props = defineProps( {
     :key="item.id"
     :thumbnail="item.thumbnail"
     :name="item.name"
+    :date="item.date"
     />
   </div>
 

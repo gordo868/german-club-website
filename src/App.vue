@@ -5,36 +5,39 @@ import NavBar from '@/components/NavBar.vue'
 <template>
   <section class="container">
     <header>
-      <nav-bar/>
+      <nav-bar />
     </header>
 
     <section class="content">
-      <router-view/>
+      <router-view />
     </section>
 
-    <footer>
-      Made by Liz
-    </footer>
+<!--    <footer>Made by Liz</footer>-->
   </section>
 </template>
 
 <style scoped>
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+
   section.container {
     display: flex;
     flex-direction: column;
     gap: 10px;
-
-    > * {
-      border: 1px solid black;
-    }
+    justify-content: center;
 
     .content {
-      background-color: white;
+      background-color: #f1f1f1;
       color: black;
       padding: 10px;
       border-radius: 10px;
 
       p {
+
         &:first-of-type {
           margin-top: 0;
         }
@@ -45,9 +48,12 @@ import NavBar from '@/components/NavBar.vue'
       }
     }
 
-    footer {
+   /* footer {
       text-align: center;
       padding: 10px;
-    }
+      font-family: Roboto, sans-serif;
+      margin: 0 auto;
+    }*/
   }
+}
 </style>
